@@ -8,12 +8,10 @@ Outside of engineering, I am raising four kids with my husband Erik and enjoying
 
 - Systems Engineering & Systems Architecture
 - Model-Based Systems Engineering (MBSE) & Digital Engineering
-- Multidisciplinary System Design & Integration
 - Electrical Engineering & Embedded Systems
 - Radar, RF & Remote Sensing
 - Signal Processing & Sensor Fusion
-- Space & Mission Systems
-- Cybersecurity & Cyber-Physical Systems
+- Cybersecurity
 - Computational Modeling & Simulation (MATLAB, Python)
 - Applied Mathematics
 
