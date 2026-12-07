@@ -6,12 +6,15 @@ Outside of engineering, I am raising four kids with my husband Erik and enjoying
 
 ## Areas of Interest
 
-- Programming (Python, MATLAB)
-- Arduino and Embedded Systems
-- Cybersecurity
-- Systems Engineering & MBSE
-- Signal Processing
-- Remote Sensing
+- Systems Engineering & Systems Architecture
+- Model-Based Systems Engineering (MBSE) & Digital Engineering
+- Multidisciplinary System Design & Integration
+- Electrical Engineering & Embedded Systems
+- Radar, RF & Remote Sensing
+- Signal Processing & Sensor Fusion
+- Space & Mission Systems
+- Cybersecurity & Cyber-Physical Systems
+- Computational Modeling & Simulation (MATLAB, Python)
 - Applied Mathematics
 
 My repositories include coursework, technical labs, and independent projects I pursue in my free time.
